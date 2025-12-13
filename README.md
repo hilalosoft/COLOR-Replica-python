@@ -27,8 +27,8 @@ This repository demonstrates how to:
 
 ### 1) Clone & set up environment
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/hilalosoft/COLOR-Replica-python
+cd COLOR-Replica-python
 
 # (Optional but recommended) create a virtual environment
 python -m venv .venv
