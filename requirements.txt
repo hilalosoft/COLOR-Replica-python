@@ -1,0 +1,5 @@
+
+robotframework>=6.1
+robotframework-seleniumlibrary>=6.2.0
+selenium>=4.24.0
+

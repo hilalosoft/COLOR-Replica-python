@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Dynamic changed</title></head>
+<body>
+  <ul id="list"></ul>
+  <script>
+    const id = 'order-' + Math.floor(Math.random()*1000);
+    document.querySelector('#list').innerHTML = `<li data-item="${id}">Details</li>`;
+  </script>
+</body>
+</html>
